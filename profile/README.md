@@ -6,7 +6,9 @@ AGPL-3.0.
 
 Hourmere Cloud, operated by Cobaltmere, is in an invitation-only preview at
 [app.hourmere.com](https://app.hourmere.com). Sign-ups are currently closed.
-There is no stable open-source release yet, and no release date has been set.
+Hourmere 1.0.0 is available for self-hosting: see the
+[releases](https://github.com/hourmere/hourmere/releases) and the
+[self-hosting guide](https://hourmere.com/docs/self-hosting).
 
 - **Source code:** [hourmere/hourmere](https://github.com/hourmere/hourmere)
 - **Website:** [hourmere.com](https://hourmere.com)
